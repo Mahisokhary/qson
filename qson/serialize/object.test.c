@@ -1,4 +1,4 @@
-#include <test/qson/serialize/serialize.internal.h>
+#include "serialize.test.internal.h"
 
 bool _test_qson_serialize_object() {
 	test_run_log("qson_serialize_object");
