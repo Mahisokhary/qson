@@ -1,5 +1,5 @@
-#ifndef _test_test_h_
-#define _test_test_h_
+#ifndef _test_internal_h_
+#define _test_internal_h_
 
 #include <stdio.h>
 #include <stdbool.h>

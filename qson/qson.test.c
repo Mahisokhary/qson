@@ -1,11 +1,11 @@
-#include <test/test.h>
+#include <test.internal.h>
 
 extern bool test_qson_deserialize();
 extern bool test_qson_serialize();
 
-bool test_qson() {
+int main() {
 	bool success = 1;
 	success &= test_qson_deserialize();
 	success &= test_qson_serialize();
-	return success;
+	return !success;
 }

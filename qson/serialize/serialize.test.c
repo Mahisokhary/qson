@@ -1,4 +1,4 @@
-#include <test/qson/serialize/serialize.internal.h>
+#include "serialize.test.internal.h"
 
 extern bool test_qson_serialize_object();
 extern bool test_qson_serialize_array();

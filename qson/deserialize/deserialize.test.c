@@ -1,4 +1,4 @@
-#include <test/qson/deserialize/deserialize.internal.h>
+#include "deserialize.test.internal.h"
 
 bool test_qson_deserialize_skip_white_spaces() {
 	test_run_log("qson_deserialize_skip_white_spaces");
